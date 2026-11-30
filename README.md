@@ -14,7 +14,8 @@
 - **분석 항목:** 진료비 총액, 전년 대비 증가액, 전년 대비 증가율
 - **단위:** 억 원, %
 
-[국민건강보험공단 연도별 요양급여비 추이 원본 자료](https://www.nhis.or.kr/announce/wbhaec11403m01.do)
+**원본 통계 바로가기:** [국민건강보험공단 - 연도별 요양급여비 추이](https://www.nhis.or.kr/announce/wbhaec11403m01.do)  
+**대체 접속 경로:** [국민건강보험공단 경영공시 메인 페이지](https://www.nhis.or.kr/announce/index.do)에서 '연도별 요양급여비 추이'를 선택
 
 ※ 진료비는 공단부담금과 환자 본인부담금을 합한 요양급여비용 총액을 의미하며, 비급여 의료비는 포함하지 않는다.
 
@@ -112,5 +113,6 @@ xychart-beta
 
 ## 8. 참고 자료
 
-- [국민건강보험공단 - 연도별 요양급여비 추이](https://www.nhis.or.kr/announce/wbhaec11403m01.do)
+- [국민건강보험공단 - 연도별 요양급여비 추이 원본 통계](https://www.nhis.or.kr/announce/wbhaec11403m01.do)
+- [국민건강보험공단 경영공시 메인 페이지(대체 경로)](https://www.nhis.or.kr/announce/index.do)
 - [건강보험심사평가원 보건의료빅데이터개방시스템](https://opendata.hira.or.kr/)
