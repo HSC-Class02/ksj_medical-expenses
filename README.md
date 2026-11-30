@@ -113,6 +113,6 @@ xychart-beta
 
 ## 8. 참고 자료
 
-- [국민건강보험공단 - 연도별 요양급여비 추이 원본 통계](https://www.nhis.or.kr/announce/wbhaec11403m01.do)
-- [국민건강보험공단 경영공시 메인 페이지(대체 경로)](https://www.nhis.or.kr/announce/index.do)
-- [건강보험심사평가원 보건의료빅데이터개방시스템](https://opendata.hira.or.kr/)
+- [국민건강보험공단 공식 통계 페이지 - 연도별 요양급여비 추이](https://www.nhis.or.kr/announce/wbhaec11403m01.do)
+- [국민건강보험공단 경영공시 메인 페이지(대체 접속)](https://www.nhis.or.kr/announce/index.do)
+- [건강보험심사평가원 보건의료빅데이터개방시스템 - 서비스 소개](https://opendata.hira.or.kr/op/opb/selectHelhMedDataInfoView.do?divId=cdm)
