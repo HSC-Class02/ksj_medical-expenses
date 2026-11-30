@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2015년부터 2025년까지 건강보험심사평가원 건강보험 심사결정 진료비 변화 추이 대시보드">
+  <title>건강보험 진료비 변화 대시보드 | 2015–2025</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{--ink:#172b4d;--muted:#718096;--line:#e7edf5;--blue:#356ae6;--cyan:#36a6c8;--bg:#f4f7fb;--card:#fff;--navy:#142744}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}
+    .wrap{max-width:1180px;margin:auto;padding:34px 24px 56px}.hero{background:linear-gradient(125deg,#142744,#244a78);color:#fff;border-radius:22px;padding:34px 38px;margin-bottom:22px;position:relative;overflow:hidden}
+    .eyebrow{font-size:12px;letter-spacing:1.5px;color:#a9c9ff;font-weight:700}.hero h1{font-size:clamp(25px,4vw,38px);margin:12px 0 10px;letter-spacing:-1.2px}.hero p{margin:0;color:#d5e2f5;line-height:1.7;max-width:760px;font-size:14px}
+    .hero .period{display:inline-block;margin-top:20px;border:1px solid #6f8bad;border-radius:30px;padding:7px 13px;font-size:12px;color:#e5efff}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin:28px 2px 13px;gap:12px}.section-head h2{font-size:18px;margin:0}.section-head span{font-size:12px;color:var(--muted)}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 14px rgba(25,55,95,.035)}
+    .kpi-label{font-size:12px;color:var(--muted);font-weight:600}.kpi-value{font-size:clamp(21px,2.6vw,29px);font-weight:750;letter-spacing:-.8px;margin:10px 0 5px}.kpi-note{font-size:11px;color:var(--muted)}
+    .charts{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}.chart-card{min-height:340px}.chart-title{font-size:14px;font-weight:700;margin:0 0 4px}.chart-sub{font-size:11px;color:var(--muted);margin-bottom:18px}.chart-area{height:255px;position:relative}
+    .lower{display:grid;grid-template-columns:1fr 1fr;gap:14px}.insight{line-height:1.75;font-size:13px;color:#42536b}.insight strong{color:var(--ink)}.insight ul{padding-left:18px;margin:10px 0 0}.insight li{margin:7px 0}
+    .table-wrap{overflow-x:auto}.data-table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}.data-table th{text-align:right;color:var(--muted);font-weight:600;padding:11px 9px;border-bottom:1px solid var(--line)}.data-table th:first-child,.data-table td:first-child{text-align:left}.data-table td{text-align:right;padding:11px 9px;border-bottom:1px solid #eff3f8;font-variant-numeric:tabular-nums}.data-table tr:last-child td{border-bottom:0}.data-table tr.highlight{background:#f2f7ff;font-weight:700}
+    .source{font-size:11px;color:var(--muted);line-height:1.8;margin-top:22px}.source a{color:#356ae6;text-decoration:none}.source a:hover{text-decoration:underline}.foot{margin-top:18px;padding-top:15px;border-top:1px solid var(--line);font-size:11px;color:#8793a5}
+    @media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.charts,.lower{grid-template-columns:1fr}.chart-card{min-height:320px}}
+    @media(max-width:520px){.wrap{padding:18px 13px 36px}.hero{padding:25px 22px;border-radius:17px}.kpis{gap:9px}.card{padding:15px}.kpi-value{font-size:22px}.chart-area{height:230px}.section-head{align-items:start;flex-direction:column;gap:5px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">HEALTHCARE DATA INSIGHT · 2015—2025</div>
+    <h1>건강보험 진료비 변화 추이</h1>
+    <p>건강보험심사평가원의 연도별 건강보험 심사실적을 바탕으로 심사결정 진료비의 장기 추세와 전년 대비 증가율을 살펴봅니다.</p>
+    <span class="period">분석 기간 · 2015년–2025년</span>
+  </header>
+
+  <div class="section-head"><h2>핵심 지표</h2><span>단위: 조 원, % · 심사결정 기준</span></div>
+  <section class="kpis">
+    <article class="card"><div class="kpi-label">2025년 심사결정 진료비</div><div class="kpi-value">124.46조 원</div><div class="kpi-note">2015년 대비 약 2.1배</div></article>
+    <article class="card"><div class="kpi-label">2015–2025년 누적 증가액</div><div class="kpi-value">66.44조 원</div><div class="kpi-note">10년간 증가한 금액</div></article>
+    <article class="card"><div class="kpi-label">2015년 대비 증가율</div><div class="kpi-value">114.5%</div><div class="kpi-note">2015년 기준 총 증가율</div></article>
+    <article class="card"><div class="kpi-label">2025년 전년 대비 증가율</div><div class="kpi-value">6.7%</div><div class="kpi-note">2024년 대비 증가율</div></article>
+  </section>
+
+  <div class="section-head"><h2>연도별 변화</h2><span>각 그래프의 단위를 확인해 주세요.</span></div>
+  <section class="charts">
+    <article class="card chart-card"><h3 class="chart-title">연도별 심사결정 진료비 총액</h3><div class="chart-sub">2015–2025년 · 단위: 조 원</div><div class="chart-area"><canvas id="totalChart" aria-label="연도별 심사결정 진료비 총액 그래프"></canvas></div></article>
+    <article class="card chart-card"><h3 class="chart-title">전년 대비 진료비 증가율</h3><div class="chart-sub">2016–2025년 · 단위: %</div><div class="chart-area"><canvas id="growthChart" aria-label="전년 대비 진료비 증가율 그래프"></canvas></div></article>
+  </section>
+
+  <div class="section-head"><h2>시기별 해석</h2><span>시기 구분은 분석을 위한 분류이며 인과관계를 의미하지 않습니다.</span></div>
+  <section class="lower">
+    <article class="card insight">
+      <strong>코로나19 이전 · 2015–2019</strong>
+      <ul><li>진료비는 <strong>58.02조 원에서 85.79조 원</strong>으로 꾸준히 증가했습니다.</li><li>2018년 전년 대비 증가율은 <strong>11.9%</strong>로 분석 기간 중 가장 높았습니다.</li></ul>
+    </article>
+    <article class="card insight">
+      <strong>코로나19 유행 시기 · 2020–2022</strong>
+      <ul><li>2020년 증가율은 <strong>1.2%</strong>로 분석 기간 중 가장 낮았습니다.</li><li>이후 2021년 7.7%, 2022년 10.1%로 다시 높아졌습니다.</li></ul>
+    </article>
+    <article class="card insight">
+      <strong>일상회복 및 코로나19 이후 · 2023–2025</strong>
+      <ul><li>2023년은 방역조치 종료와 일상회복이 진행된 <strong>전환기</strong>로 해석할 필요가 있습니다.</li><li>증가율은 2023년 9.5%, 2024년 3.5%, 2025년 6.7%로 연도별 차이를 보였습니다.</li></ul>
+    </article>
+    <article class="card insight">
+      <strong>전체 분석 결과 · 2015–2025</strong>
+      <ul><li>심사결정 진료비는 10년 동안 약 <strong>114.5%</strong> 증가했습니다.</li><li>장기적인 증가 추세 속에서도 연도별 증가 속도에는 차이가 나타났습니다.</li></ul>
+    </article>
+  </section>
+
+  <div class="section-head"><h2>연도별 상세 데이터</h2><span>원자료 단위: 억 원</span></div>
+  <section class="card table-wrap">
+    <table class="data-table">
+      <thead><tr><th>연도</th><th>진료비(억 원)</th><th>증가액(억 원)</th><th>증가율</th></tr></thead>
+      <tbody id="dataRows"></tbody>
+    </table>
+  </section>
+
+  <section class="source">
+    <strong>데이터 출처 및 분석 기준</strong><br>
+    주요 원자료: <a href="https://www.hira.or.kr/dummy.do?pgmid=HIRAA040035000000" target="_blank" rel="noopener">건강보험심사평가원 심사실적(연도별 통계)</a>의 건강보험 항목.<br>
+    보조 확인 자료: <a href="https://www.hira.or.kr/bbs/68/2025/01/BZ202501020996986.pdf" target="_blank" rel="noopener">2023년 진료비통계 연보</a> · <a href="https://opendata.hira.or.kr/" target="_blank" rel="noopener">보건의료빅데이터개방시스템</a><br>
+    심사결정 진료비는 요양기관이 청구한 요양급여비용 중 심사결정된 금액이며, 비급여 의료비는 포함하지 않습니다. 건강보험 항목만 분석했으며 의료급여 등 다른 의료보장 항목은 제외했습니다. 증가율은 전년 대비 증가액을 전년도 진료비로 나누어 소수점 첫째 자리까지 반올림했습니다.
+  </section>
+  <footer class="foot">본 대시보드는 공개된 연도별 통계를 이해하기 쉽게 시각화한 학습·분석 프로젝트입니다. 연도별 동향만으로 특정 정책이나 사건의 인과적 영향을 단정할 수 없습니다.</footer>
+</main>
+<script>
+const years = [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025];
+const expenses = [580170,646623,696271,779141,857938,868339,934984,1029770,1127431,1166520,1244578];
+const increases = [null,66453,49648,82870,78797,10401,66645,94786,97661,39089,78058];
+const rates = [null,11.5,7.7,11.9,10.1,1.2,7.7,10.1,9.5,3.5,6.7];
+const fmt = n => n.toLocaleString("ko-KR");
+document.getElementById("dataRows").innerHTML = years.map((y,i) =>
+  '<tr class="'+(y===2025?'highlight':'')+'"><td>'+y+'</td><td>'+fmt(expenses[i])+'</td><td>'+(increases[i]===null?'–':fmt(increases[i]))+'</td><td>'+(rates[i]===null?'–':rates[i].toFixed(1)+'%')+'</td></tr>'
+).join("");
+if (window.Chart) {
+  Chart.defaults.font.family = 'Inter, "Noto Sans KR", sans-serif';
+  Chart.defaults.color = "#718096";
+  const common = {responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{backgroundColor:"#142744",padding:11,displayColors:false}},scales:{x:{grid:{display:false},ticks:{maxRotation:0}},y:{grid:{color:"#edf1f6"},beginAtZero:true}}};
+  new Chart(document.getElementById("totalChart"),{type:"bar",data:{labels:years,datasets:[{data:expenses.map(v=>+(v/10000).toFixed(2)),backgroundColor:years.map((y,i)=>i===10?"#244a78":"#8eb4e8"),borderRadius:6,maxBarThickness:34}]},options:{...common,scales:{...common.scales,y:{...common.scales.y,title:{display:true,text:"조 원"}}},plugins:{...common.plugins,tooltip:{...common.plugins.tooltip,callbacks:{label:c=>c.parsed.y.toFixed(2)+"조 원"}}}}});
+  new Chart(document.getElementById("growthChart"),{type:"line",data:{labels:years.slice(1),datasets:[{data:rates.slice(1),borderColor:"#36a6c8",backgroundColor:"rgba(54,166,200,.13)",fill:true,tension:.3,pointRadius:4,pointHoverRadius:6,pointBackgroundColor:"#36a6c8",borderWidth:2.5}]},options:{...common,scales:{...common.scales,y:{...common.scales.y,title:{display:true,text:"증가율 (%)"},suggestedMax:14}},plugins:{...common.plugins,tooltip:{...common.plugins.tooltip,callbacks:{label:c=>c.parsed.y.toFixed(1)+"%"}}}}});
+} else {
+  document.querySelectorAll(".chart-area").forEach(el=>el.innerHTML="<p style='color:#718096;font-size:13px'>그래프를 불러오지 못했습니다. 인터넷 연결 후 새로고침해 주세요.</p>");
+}
+</script>
+</body>
+</html>
