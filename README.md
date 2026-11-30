@@ -2,7 +2,8 @@
 
 ## 대시보드 바로가기
 
-- [건강보험 진료비 변화 대시보드 열기](./index.html) — GitHub Pages 배포 후 웹 대시보드로 확인할 수 있습니다.
+- [배포된 대시보드 열기](https://ksj-medical-expenses.vercel.app/) — Vercel에서 제공하는 공개 웹 대시보드입니다.
+- [대시보드 소스 파일(index.html)](./index.html)
 
 ## 1. 프로젝트 소개
 
